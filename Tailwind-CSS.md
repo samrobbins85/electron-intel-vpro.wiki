@@ -1,1 +1,3 @@
 This application is configured with [Tailwind CSS](https://tailwindcss.com/). This explains all the classes I have applied to all the HTML elements. You can find what they correlate to using the documentation or the Tailwind CSS VS Code extension, but all the names have a sensible correlation to CSS.
+
+Ensure that the regular expressions in `tailwind.config.js` cover the files you want to use it in.
